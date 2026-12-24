@@ -1,0 +1,14 @@
+build/
+bin/
+obj/
+.vs/
+*.exe
+*.dll
+*.pdb
+*.log
+*.tmp
+*.dat
+*.zip
+.env*
+player-client.txt
+__pycache__/
